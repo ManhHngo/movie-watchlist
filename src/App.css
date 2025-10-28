@@ -1,0 +1,25 @@
+nav {
+  background: #333;
+  color: white;
+  padding: 1rem;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  width: 100%;
+}
+
+nav a {
+  color: #ffcc00;
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  margin: 0;
+}
